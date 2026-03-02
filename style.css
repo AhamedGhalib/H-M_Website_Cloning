@@ -1,0 +1,333 @@
+/* ================= RESET ================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'DM Sans', sans-serif;
+}
+
+body {
+    background: #fff;
+    color: #222;
+}
+
+
+/* ================= NAVBAR ================= */
+
+nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    height: 48px;
+    background: #fff;
+    border-bottom: 1px solid #e4e4e4;
+    z-index: 9999;
+}
+
+.top-row {
+    height: 48px;
+    display: flex;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.logo img {
+    height: 24px;
+    cursor: pointer;
+}
+
+.main-menu {
+    display: flex;
+    list-style: none;
+    gap: 35px;
+    padding-left: 50px;
+}
+
+.main-menu li {
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.main-menu li:hover {
+    font-weight: 600;
+}
+
+.right-icons {
+    margin-left: auto;
+    display: flex;
+    gap: 20px;
+}
+
+.icon-item {
+    font-size: 18px;
+    cursor: pointer;
+}
+
+
+/* ================= LAYOUT ================= */
+
+.desktop-container {
+    padding-top: 48px;
+}
+
+
+/* ================= HERO ================= */
+
+.hero {
+    background-image: url('https://image.hm.com/content/dam/ind-local-assets/holi/IN_9053B_Teaser_16x9_W9.jpg?imwidth=1920');
+    background-size: cover;
+    background-position: center;
+    height: calc(100vh - 48px);
+    position: relative;
+}
+
+.campaign-bar {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    background: #fff;
+}
+
+.denim-toggle-btn {
+    width: 100%;
+    padding: 14px 24px;
+    display: flex;
+    justify-content: space-between;
+    border: none;
+    border-top: 1px solid #e4e4e4;
+    border-bottom: 1px solid #e4e4e4;
+    background: #fff;
+    cursor: pointer;
+}
+
+.btn-label {
+    font-size: 14px;
+    font-weight: 400;
+    letter-spacing: .5px;
+}
+
+/* ================= SPLIT CAMPAIGN ================= */
+
+.split-campaign {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    width: 100%;
+}
+
+.campaign-item {
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.campaign-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+/* subtle zoom like H&M */
+.campaign-item:hover img {
+    transform: scale(1.03);
+}
+
+/* bottom caption bar */
+.campaign-caption {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+
+    background: #fff;
+    border-top: 1px solid #e4e4e4;
+
+    padding: 18px 24px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.campaign-caption span {
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: 0.4px;
+}
+
+.campaign-caption i {
+    font-size: 18px;
+}
+
+/* ================= NEW IN GRID ================= */
+
+.new-in {
+    background: #f5f5f5;
+    padding: 25px 0 40px;
+}
+
+.new-in-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+    padding: 0 24px 20px;
+}
+
+.new-in-header h3 {
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: .4px;
+}
+
+.new-in-grid {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 0px;
+}
+
+.new-card {
+    width: 100%;
+    overflow: hidden;
+}
+
+.new-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform .35s ease;
+}
+
+/* subtle H&M hover */
+.new-card:hover img {
+    transform: scale(1.03);
+}
+
+
+/* ================= PRODUCTS ================= */
+
+.content-wrapper {
+    max-width: 1400px;
+    margin: auto;
+}
+
+.products-section {
+    padding: 40px 60px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+}
+
+.image-container {
+    position: relative;
+    overflow: hidden;
+}
+
+.image-container img {
+    width: 100%;
+}
+
+.quick-add {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    padding: 12px;
+    background: rgba(255,255,255,.9);
+    border: none;
+    transform: translateY(100%);
+    transition: .3s;
+}
+
+.card:hover .quick-add {
+    transform: translateY(0);
+}
+
+.desc {
+    margin-top: 12px;
+    font-size: 13px;
+}
+
+.price {
+    font-weight: 600;
+}
+
+
+/* ================= DESCRIPTION ================= */
+
+.category-description {
+    padding: 60px 20px 40px;
+}
+
+.description-wrapper {
+    max-width: 900px;
+    margin: auto;
+}
+
+.description-wrapper h3 {
+    margin-bottom: 18px;
+}
+
+.description-wrapper p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #555;
+}
+
+
+/* ================= FOOTER ================= */
+
+.hm-footer {
+    background: #f5f5f5;
+    margin-top: 40px;
+    padding: 50px 60px;
+}
+
+.breadcrumb {
+    font-size: 13px;
+    margin-bottom: 40px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1.2fr;
+    gap: 60px;
+}
+
+.footer-col h4 {
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+.footer-col ul {
+    list-style: none;
+}
+
+.footer-col li {
+    margin-bottom: 12px;
+    font-size: 14px;
+}
+
+.newsletter p {
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.footer-bottom {
+    margin-top: 60px;
+}
+
+.footer-bottom img {
+    width: 60px;
+}
+
+.region {
+    margin-top: 20px;
+    display: flex;
+    gap: 20px;
+}
